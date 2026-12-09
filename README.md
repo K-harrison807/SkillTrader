@@ -12,7 +12,7 @@ The project solves a major campus pain point: **student financial stress**. Inst
 ![Skills](https://github.com/K-harrison807/SkillTrader/blob/main/Skilltrader/campusSkillTraderScreenshots/skills.png)
 ![SkillDetails](https://github.com/K-harrison807/SkillTrader/blob/main/Skilltrader/campusSkillTraderScreenshots/skillDetails.png)
 ![SearchBox](https://github.com/K-harrison807/SkillTrader/blob/main/Skilltrader/campusSkillTraderScreenshots/searchBox.png)
-![Trades](https://github.com/K-harrison807/SkillTrader/blob/main/Skilltrader/campusSkillTraderScreenshots/searchBox.png)
+![Trades](https://github.com/K-harrison807/SkillTrader/blob/main/Skilltrader/campusSkillTraderScreenshots/trades.png)
 
 
 
