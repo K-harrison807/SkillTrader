@@ -6,7 +6,7 @@ Campus SkillTrader is a desktop application built in Java that serves as a cashl
 
 The project solves a major campus pain point: **student financial stress**. Instead of spending money they don't have on services (like fixing a crashed laptop), students trade their skills. A student who can fix a computer might trade their time with a student who can offer mathematics tutoring or graphic design. By removing money from the equation, this app reduces financial strain on both students and their parents.
 
-![Messages](https://github.com/K-harrison807/mini-facebook-php/blob/main/webApp%20Screenshots/Screenshot%202025-10-31%20184651.png)
+![Login](https://github.com/K-harrison807/SkillTrader/blob/main/Skilltrader/campusSkillTraderScreenshots/loginScreen.png)
 ![Messages](https://github.com/K-harrison807/mini-facebook-php/blob/main/webApp%20Screenshots/Screenshot%202025-10-31%20184651.png)
 ![Messages](https://github.com/K-harrison807/mini-facebook-php/blob/main/webApp%20Screenshots/Screenshot%202025-10-31%20184651.png)
 ![Messages](https://github.com/K-harrison807/mini-facebook-php/blob/main/webApp%20Screenshots/Screenshot%202025-10-31%20184651.png)
